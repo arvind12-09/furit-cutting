@@ -103,7 +103,7 @@
       <p class="eyebrow">Privacy and transparency</p>
       <h1>Privacy Policy</h1>
       <p>Fruit Slicer 3D Blast</p>
-      <span class="updated">Last updated: 29 November 2026</span>
+      <span class="updated">Last updated: 7 December 2026</span>
     </header>
 
     <main>
@@ -118,7 +118,7 @@
         <div><span>App name</span><strong>Fruit Slicer 3D Blast</strong></div>
         <div><span>Developer</span><strong>Arvind Kumar</strong></div>
         <div><span>Android package name</span><strong>com.arvind.fruitslicer3dblast</strong></div>
-        <div><span>Reviewed app version</span><strong>1.1 (version code 3)</strong></div>
+        <div><span>Reviewed app version</span><strong>1.3 (version code 5)</strong></div>
       </div>
 
       <div class="summary">
@@ -126,8 +126,8 @@
         reviewed version, does not include advertising or analytics SDKs. Game progress and
         preferences are saved locally on your device. The Google Play in-app update library does,
         however, process limited technical information when the Game checks for updates. Android
-        backup may also back up the Game's local settings and progress if backup is enabled on
-        your device.
+        backup is turned off for the Game, so your progress is not backed up by the Game and may
+        not be restored if you reinstall it or move to a new phone.
       </div>
 
       <h2>1. Information we collect and receive</h2>
@@ -183,24 +183,13 @@
         does not send these locally stored gameplay records to a server operated by the developer.
       </p>
 
-      <h2>3. Android backup and device transfers</h2>
+      <h2>3. Android backup</h2>
       <p>
-        The reviewed Android manifest enables Android backup with
-        <code>android:allowBackup="true"</code>. Android's Auto Backup feature can include
-        SharedPreferences and other app data in a device backup or device-to-device transfer,
-        depending on Android version, device configuration, and the user's backup settings.
-        As a result, some Game progress or settings may be backed up by Android/Google and may
-        be restored to a device later.
-      </p>
-      <p>
-        Such backup and restore operations are controlled by Android and the backup service
-        provider, not by the developer. We do not have access to your Google Account backups.
-        For details about backup controls and handling, see
-        <a href="https://developer.android.com/identity/data/autobackup"
-           target="_blank" rel="noopener noreferrer">Android Auto Backup documentation</a>
-        and Google's
-        <a href="https://policies.google.com/privacy"
-           target="_blank" rel="noopener noreferrer">Privacy Policy</a>.
+        Android backup is disabled for the Game in its app settings
+        (<code>android:allowBackup="false"</code>). The Game does not ask Android to copy its
+        saved progress or settings to your Google Account. As a result, your progress and coins
+        are kept only on your device and may be lost if you uninstall the Game, clear its data,
+        or move to a new device.
       </p>
 
       <h2>4. Permissions and device features</h2>
@@ -215,7 +204,7 @@
         the project version reviewed and may change if future versions add features or SDKs.
       </p>
 
-      <h2>5. Sharing, rating, and contacting the developer</h2>
+      <h2>5. Sharing and external links</h2>
       <ul>
         <li>
           <strong>Share the Game:</strong> If you choose Share, Android opens the system sharing
@@ -223,21 +212,13 @@
           destination app or person you select receives the content you choose to share.
         </li>
         <li>
-          <strong>Rate the Game:</strong> The rating option opens the Game's Google Play listing.
-          Google Play handles any activity on its service under Google's terms and privacy policy.
-        </li>
-        <li>
-          <strong>Contact the developer:</strong> The contact option opens an email app and
-          pre-fills the developer's email address and a subject. You decide whether to write and
-          send an email. If you send one, the email provider and the information you include are
-          handled by the email service you use. We use the message to respond to your enquiry.
-        </li>
-        <li>
           <strong>Privacy Policy:</strong> The policy link opens this page in your browser.
         </li>
       </ul>
       <p>
-        The Game does not read your email inbox or contacts when you use these options.
+        The Game does not read your email inbox, contacts or other apps when you use these
+        options. The Game has no feedback or contact button; if you choose to email the developer
+        yourself, see Section 14.
       </p>
 
       <h2>6. Advertising, analytics, accounts, and purchases</h2>
@@ -254,21 +235,23 @@
         The Game does not ask players to provide their name, email address, date of birth, or
         other personal details to play. It has no account registration or in-game chat in the
         reviewed version. The Google Play update service may process the technical information
-        described in Section 1, and Android backup may operate as described in Section 3.
+        described in Section 1. The Game does not track or monitor the behaviour of players,
+        does not show targeted advertising, and does not knowingly process personal data of
+        children.
       </p>
       <p>
         If a parent or guardian has a question about the Game's privacy practices, they may
-        contact the developer using the details in Section 11. We will review privacy enquiries
+        contact the developer using the details in Section 14. We will review privacy enquiries
         and respond as appropriate.
       </p>
 
       <h2>8. How information is used</h2>
       <p>Information handled by the Game and its supporting platform features is used for these purposes:</p>
       <ul>
-        <li>To save and restore local gameplay progress and settings;</li>
+        <li>To save local gameplay progress and settings on your device;</li>
         <li>To provide vibration feedback when enabled;</li>
         <li>To check for and deliver Game updates through Google Play; and</li>
-        <li>To respond when you voluntarily contact the developer.</li>
+        <li>To respond when you voluntarily email the developer or make a privacy request.</li>
       </ul>
       <p>
         The developer does not use local gameplay records for advertising, behavioural profiling,
@@ -278,15 +261,9 @@
       <h2>9. Data retention and deletion</h2>
       <p>
         Local gameplay records remain in the Game's private app storage until you clear the
-        Game's storage/data through Android Settings or uninstall the Game. Clearing storage
-        removes the local saved progress and settings.
-      </p>
-      <p>
-        If Android backup is enabled, a separate backup copy may remain under the backup
-        provider's retention and account controls, and may be restored later. Removing the local
-        app or clearing its local storage does not necessarily immediately remove a previously
-        created cloud or device-transfer backup. Please use your device and Google Account
-        backup settings for information about managing those copies.
+        Game's storage/data through Android Settings or uninstall the Game. Clearing storage or
+        uninstalling removes the saved progress and settings from your device. Because Android
+        backup is disabled for the Game, the Game does not create a separate backup copy.
       </p>
       <p>
         If you email the developer, the message may remain in the developer's email account for
@@ -304,36 +281,39 @@
       <p>
         Gameplay data is stored in the Game's private Android app storage rather than in a
         developer-operated game database. Android's app sandbox and the security features of
-        your device help protect this local data. If Android backup is enabled, backup protection
-        and encryption depend on the Android version, device, account, and backup configuration.
-        Google states that Play In-App Updates data is encrypted in transit/handling as described
-        in its documentation.
+        your device help protect this local data. The Game does not add its own separate
+        encryption to these records, and it does not collect sensitive personal information.
+        Google states that Play In-App Updates data is encrypted as described in its documentation.
       </p>
       <p>
-        No method of electronic storage or transmission can be guaranteed to be completely
-        secure. Keep your device and Google Account protected and use the security settings
-        provided by your device and service providers.
+        If you email the developer, keep your message free of sensitive information. No method of
+        electronic storage or transmission can be guaranteed to be completely secure. Keep your
+        device and Google Account protected and use the security settings provided by your device
+        and service providers.
       </p>
 
-      <h2>11. Your choices and privacy requests</h2>
+      <h2>11. Your choices and rights</h2>
       <ul>
-        <li>You can disable vibration in the Game's settings.</li>
+        <li>You can disable sound and vibration in the Game's settings.</li>
         <li>You can clear the Game's local data in Android Settings.</li>
         <li>You can uninstall the Game to remove its local app installation and local data.</li>
-        <li>You can manage Android/Google backup through your device and Google Account settings.</li>
-        <li>You can choose whether to use the share, rate, or email options.</li>
+        <li>You can choose whether to share the Game or email the developer.</li>
       </ul>
       <p>
         The Game does not create a user account or maintain a developer-side profile of your
-        gameplay. If you have a privacy question or request, contact the developer below and
-        explain your request. We will review it and respond as appropriate.
+        gameplay. The developer holds personal data only if you email us (for example your email
+        address and message). To the extent the Digital Personal Data Protection Act, 2023 (India)
+        applies, you may ask us to give you a summary of that data, correct or update it, erase it,
+        or withdraw your consent to its use, and you may nominate another person to exercise
+        these rights for you. Send your request to the Grievance Officer in Section 14. We use
+        your email only to reply and do not share it for marketing.
       </p>
 
       <h2>12. Third-party services and external links</h2>
       <p>
-        The Game interacts with Google Play for its in-app update and store-link features and
-        relies on Android to open external browser, sharing, and email apps when you choose those
-        features. Those services and apps are operated by their respective providers and are
+        The Game interacts with Google Play for its in-app update feature, and the Share text
+        contains a Google Play link. The Game relies on Android to open external browser and
+        sharing apps when you choose those features. Those services and apps are operated by their respective providers and are
         governed by their own privacy policies and terms. We encourage you to review those
         policies before using their services.
       </p>
@@ -346,12 +326,14 @@
         date it is published here.
       </p>
 
-      <h2>14. Contact the developer</h2>
+      <h2>14. Grievance Officer and contact</h2>
       <div class="contact">
-        <p><strong>Developer:</strong> Arvind Kumar</p>
+        <p><strong>Grievance Officer:</strong> Arvind Kumar (Developer)</p>
         <p><strong>App:</strong> Fruit Slicer 3D Blast</p>
         <p><strong>Email:</strong> <a href="mailto:arvind.mns18@gmail.com">arvind.mns18@gmail.com</a></p>
-        <p class="muted">For privacy questions, include “Privacy Request – Fruit Slicer 3D Blast” in the subject line.</p>
+        <p class="muted">For privacy questions, data requests or complaints, include
+          “Privacy Request – Fruit Slicer 3D Blast” in the subject line. We aim to acknowledge
+          your message and respond within 30 days.</p>
       </div>
     </main>
 
